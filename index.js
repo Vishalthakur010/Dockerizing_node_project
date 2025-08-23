@@ -7,7 +7,7 @@ app.get('/home', (req,res)=>{
     res.json({message:'Ok'})
 })
 
-app.listen(process.env.port, ()=>{
+app.listen(process.env.PORT, ()=>{
     console.log("Started the server")
 })
 
